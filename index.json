@@ -1,0 +1,33 @@
+{
+  "name": "lilToon Fog Control",
+  "id": "com.tubarin.liltoon-fog-control",
+  "url": "https://tubarin.github.io/liltoon-fog-control/index.json",
+  "author": "Tubarin",
+  "packages": {
+    "com.example.liltoon-fog-control": {
+      "versions": {
+        "0.1.0": {
+          "name": "com.example.liltoon-fog-control",
+          "displayName": "lilToon Fog Control",
+          "version": "0.1.0",
+          "unity": "2022.3",
+          "description": "Adds an animatable control for lilToon's world fog influence.",
+          "author": {
+            "name": "Tubarin"
+          },
+          "url": "https://tubarin.github.io/liltoon-fog-control/Packages/com.example.liltoon-fog-control-0.1.0.zip",
+          "vpmDependencies": {
+            "jp.lilxyzw.liltoon": "2.4.1"
+          },
+          "keywords": [
+            "lilToon",
+            "Shader",
+            "Fog",
+            "VRChat"
+          ],
+          "zipSHA256": "42843de6beb0d04129eeb7b7f77009a5a1e697bd20fc810fafb29602ab9ffd27"
+        }
+      }
+    }
+  }
+}
