@@ -13,7 +13,7 @@ https://tubarin.github.io/liltoon-fog-control/index.json
 ## Package
 
 - Package ID: `com.example.liltoon-fog-control`
-- Version: `0.1.0`
+- Version: `0.2.0`
 - Unity: `2022.3`
 - Dependency: `jp.lilxyzw.liltoon` `2.4.1`
 
