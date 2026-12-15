@@ -47,6 +47,27 @@
             "VRChat"
           ],
           "zipSHA256": "42843de6beb0d04129eeb7b7f77009a5a1e697bd20fc810fafb29602ab9ffd27"
+        },
+        "0.2.1": {
+          "name": "com.example.liltoon-fog-control",
+          "displayName": "lilToon Fog Control",
+          "version": "0.2.1",
+          "unity": "2022.3",
+          "description": "Adds animatable world fog influence and a per-material texture mask for lilToon.",
+          "author": {
+            "name": "Tubarin"
+          },
+          "url": "https://tubarin.github.io/liltoon-fog-control/Packages/com.example.liltoon-fog-control-0.2.1.zip",
+          "vpmDependencies": {
+            "jp.lilxyzw.liltoon": "2.4.1"
+          },
+          "keywords": [
+            "lilToon",
+            "Shader",
+            "Fog",
+            "VRChat"
+          ],
+          "zipSHA256": "37db9b7f88d80bde50aaa31ec6d8e90c055da56244dbed6af1c4c20559872cd6"
         }
       }
     }
